@@ -1,5 +1,3 @@
-### ***Creación del proyecto***
-
 1. Abrimos el `CMD` (o `Terminal`) para crear un nuevo proyecto de Angular. No hace falta que se abra como administrador.
 
 2. Escribimos el siguiente comando para crear un nuevo proyecto:
